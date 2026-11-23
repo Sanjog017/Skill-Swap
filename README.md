@@ -28,7 +28,7 @@ code/bin/       compiled skillswap   (git-ignored)
 
 See `wp.md`, `wof.md`, `Algorithm.md`, `flowchart.md` and `testcase.md`.
 
-## Credits
+## Credits =
 
 Aadarsh Kumar Chaudhary: github.com/Aadarshchaadhary
 
